@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Musicfy – Mobile Music App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0b0b10;
+  color:#fff;
+}
+
+/* ===== MOBILE APP CONTAINER ===== */
+.app{
+  max-width:420px;
+  margin:auto;
+}
+
+/* ===== TOP NAV ===== */
+.nav{
+  position:sticky;
+  top:0;
+  background:#0f172a;
+  padding:16px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:10;
+}
+
+.nav h3{
+  color:#22c55e;
+}
+
+.nav a{
+  color:#aaa;
+  text-decoration:none;
+  font-size:13px;
+  margin-left:14px;
+}
+
+/* ===== SECTIONS ===== */
+.section{
+  padding:22px 18px;
+}
+
+/* ===== HERO ===== */
+.hero{
+  background:linear-gradient(135deg,#1e293b,#7e89ba);
+  border-radius:20px;
+  padding:20px;
+}
+
+.hero img{
+  width:100%;
+  border-radius:18px;
+  margin-top:15px;
+}
+
+.hero h1{
+  font-size:26px;
+  margin-bottom:8px;
+}
+
+.hero p{
+  font-size:14px;
+  color:#ddd;
+}
+
+/* ===== TITLE ===== */
+.title{
+  font-size:18px;
+  margin-bottom:14px;
+}
+
+/* ===== ALBUM GRID ===== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+
+.card{
+  background:#1c1c25;
+  padding:12px;
+  border-radius:16px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+}
+
+.card img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.card h4{
+  margin-top:8px;
+  font-size:14px;
+}
+
+.card p{
+  font-size:12px;
+  color:#9ca3af;
+}
+
+/* ===== PLAYER ===== */
+.player{
+  background:#111827;
+  border-radius:20px;
+  padding:16px;
+  display:flex;
+  gap:14px;
+  align-items:center;
+}
+
+.player img{
+  width:80px;
+  height:80px;
+  object-fit:cover;
+  border-radius:14px;
+}
+
+.player h4{
+  font-size:15px;
+}
+
+.player p{
+  font-size:12px;
+  color:#22c55e;
+}
+
+.progress{
+  height:5px;
+  background:#374151;
+  border-radius:10px;
+  margin:8px 0;
+  overflow:hidden;
+}
+
+.progress span{
+  width:55%;
+  height:100%;
+  display:block;
+  background:#22c55e;
+}
+
+/* ===== CONTROLS ===== */
+.controls{
+  margin-top:6px;
+  font-size:18px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:#777;
+  padding:20px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- NAV -->
+  <div class="nav">
+    <h3>Musicfy</h3>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#browse">Browse</a>
+      <a href="#player">Player</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="section hero" id="home">
+    <h1>Biggest Hits 2025</h1>
+    <p>Stream trending tracks & playlists curated for you</p>
+    <img src="biggest hits.jpg">
+  </section>
+
+  <!-- ALBUMS -->
+  <section class="section" id="browse">
+    <h3 class="title">Popular Albums</h3>
+
+    <div class="grid">
+      <div class="card">
+        <img src="chill vibes.jpg">
+        <h4>Chill Vibes</h4>
+        <p>Relax & Unwind</p>
+      </div>
+
+      <div class="card">
+        <img src="top edm.jpg">
+        <h4>Top EDM</h4>
+        <p>Festival Beats</p>
+      </div>
+
+      <div class="card">
+        <img src="hip hop hits.jpg">
+        <h4>Hip Hop Hits</h4>
+        <p>Rap Culture</p>
+      </div>
+
+      <div class="card">
+        <img src="indian pop.jpg">
+        <h4>Indie Pop</h4>
+        <p>Fresh Sounds</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYER -->
+  <section class="section" id="player">
+    <h3 class="title">Now Playing</h3>
+
+    <div class="player">
+      <img src="black beatles.jpg">
+      <div>
+        <h4>Black Beatles</h4>
+        <p>Joey Bada$$</p>
+
+        <div class="progress">
+          <span></span>
+        </div>
+
+        <div class="controls">
+          ⏮️ &nbsp; ▶️ &nbsp; ⏭️
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    © 2025 Musicfy App UI
+  </div>
+
+</div>
+
+</body>
+</html>
